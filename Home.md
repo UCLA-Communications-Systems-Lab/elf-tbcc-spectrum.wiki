@@ -53,6 +53,7 @@ For full spectrum tables, top candidate rankings, and reproduction steps, see **
 
 - **[[Gridsearch-results]]**: Complete results, curated code designs, and distance spectrum analysis for $(62, 21)$ rate-1/3 TBCC codes across memory orders $\nu \in \{3, 4, 5, 6\}$.
 - **[[Gridsearch-results-k51n126]]**: Complete results, curated code designs, and distance spectrum analysis for $(126, 51)$ rate-$\approx 0.405$ TBCC codes for memory orders $\nu \in \{3, 4\}$.
+- **[[Gridsearch-Execution-Guide]]**: Step-by-step instructions for launching and analyzing ELF-TBCC grid searches on local GPU machines or Google Colab.
 
 ---
 
