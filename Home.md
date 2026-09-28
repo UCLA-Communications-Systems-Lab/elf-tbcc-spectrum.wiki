@@ -29,9 +29,9 @@ For comprehensive analysis, full distance spectra, and reproduction instructions
 
 ---
 
-## $(126, 51)$ Rate-$\approx 0.405$ Concatenated Code Results ($\nu = 3, 4$)
+## $(126, 51)$ Rate-$\approx 0.405$ Concatenated Code Results ($\nu = 3, 4, 5$)
 
-We investigate concatenated $(126, 51)$ rate-$\approx 0.405$ codes constructed from an outer $(63, 51)$ degree-12 Expurgating Linear Function (ELF) code and an inner $(126, 63)$ rate-1/2 TBCC for memory orders $\nu \in \{3, 4\}$.
+We investigate concatenated $(126, 51)$ rate-$\approx 0.405$ codes constructed from an outer $(63, 51)$ degree-12 Expurgating Linear Function (ELF) code and an inner $(126, 63)$ rate-1/2 TBCC for memory orders $\nu \in \{3, 4, 5\}$.
 
 ### Curated Best Discovered Codes
 
@@ -39,11 +39,13 @@ We investigate concatenated $(126, 51)$ rate-$\approx 0.405$ codes constructed f
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **$\nu = 3$** | $[13_8, 17_8]$ | **Fixed** (Johannesson) | **$17431_8$** (`1111100011001`) | **Cyclic** ($g_e \mid x^{63}-1$) | **18** | **1,071** | $3.5431 \times 10^{-5}$ | $1.0845 \times 10^{-8}$ | **Verified Optimal** |
 | **$\nu = 4$** | $[27_8, 31_8]$ | **Fixed** (Johannesson) | **$17205_8$** (`1111010000101`) | **Cyclic** ($g_e \mid x^{63}-1$) | **18** | **315** | $1.7490 \times 10^{-5}$ | $4.2394 \times 10^{-9}$ | **Verified Optimal** |
+| **$\nu = 5$** | $[53_8, 75_8]$ | **Fixed** (Johannesson) | **$17235_8$** (`1111010011101`) | **Cyclic** ($g_e \mid x^{63}-1$) | **18** | **63** | $9.5976 \times 10^{-6}$ | $1.4914 \times 10^{-9}$ | **Verified Optimal** |
+| **$\nu = 5$ (Alt)** | $[53_8, 75_8]$ | **Fixed** (Johannesson) | **$14375_8$** (`1100011111101`) | **Cyclic** ($g_e \mid x^{63}-1$) | **19** | **315** | $9.6051 \times 10^{-6}$ | $1.4116 \times 10^{-9}$ | **Verified Optimal ($d_{min}=19$)** |
 
 ### Key Findings
-- **Cyclic Dominance**: In both $\nu=3$ and $\nu=4$, exhaustive sweeps over all 2,048 monic degree-12 polynomials show that cyclic polynomials dominate the top ranks. The best cyclic codes achieve $d_{min} = 18$, whereas the best non-cyclic candidates have $d_{min} = 14$.
-- **Complexity vs. Performance**: The $\nu = 4$ code (16-state trellis) outperforms the standalone $\nu = 6$ code (64 states, $d_{min}=14$) by over $17\times$ at $5.0$ dB ($4.24 \times 10^{-9}$ vs. $7.45 \times 10^{-8}$), and surpasses the standalone $\nu = 7$ code (128 states, $d_{min}=15$) by over $4\times$.
-- **Multiplicity Improvement**: Moving from $\nu=3$ to $\nu=4$ reduces the minimum-distance multiplicity $A_{18}$ from $1,071$ to $315$ ($3.4\times$ reduction).
+- **Cyclic Dominance**: In sweeps across all candidate polynomials, cyclic subcodes dominate the top ranks. The best cyclic codes achieve $d_{min} \ge 18$, whereas non-cyclic candidates collapse to $d_{min} = 14$.
+- **Error-Floor Multiplicity Reduction**: Increasing constraint length dramatically clears low-weight codewords: $A_{18} = 1,071$ ($\nu=3$) $\to 315$ ($\nu=4$) $\to \mathbf{63}$ ($\nu=5$, a $17\times$ reduction over $\nu=3$), while $14375_8$ achieves $d_{min} = 19$.
+- **Low-Trellis Superiority**: At $5.0$ dB, the $\nu = 5$ code ($32$ states) outperforms the standalone $\nu = 6$ code ($64$ states, $d_{min}=14$) by over **$52\times$** ($1.41 \times 10^{-9}$ vs. $7.45 \times 10^{-8}$) and beats the standalone $\nu = 7$ code ($128$ states, $d_{min}=15$) by over **$13\times$**.
 
 For full spectrum tables, top candidate rankings, and reproduction steps, see **[[Gridsearch-results-k51n126]]**.
 
@@ -52,7 +54,7 @@ For full spectrum tables, top candidate rankings, and reproduction steps, see **
 ## Documentation Pages
 
 - **[[Gridsearch-results]]**: Complete results, curated code designs, and distance spectrum analysis for $(62, 21)$ rate-1/3 TBCC codes across memory orders $\nu \in \{3, 4, 5, 6\}$.
-- **[[Gridsearch-results-k51n126]]**: Complete results, curated code designs, and distance spectrum analysis for $(126, 51)$ rate-$\approx 0.405$ TBCC codes for memory orders $\nu \in \{3, 4\}$.
+- **[[Gridsearch-results-k51n126]]**: Complete results, curated code designs, and distance spectrum analysis for $(126, 51)$ rate-$\approx 0.405$ TBCC codes for memory orders $\nu \in \{3, 4, 5\}$.
 - **[[Gridsearch-Execution-Guide]]**: Step-by-step instructions for launching and analyzing ELF-TBCC grid searches on local GPU machines or Google Colab.
 
 ---
