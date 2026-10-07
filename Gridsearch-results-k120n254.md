@@ -60,3 +60,20 @@ Ties: 217. Seven pilot/CPU spectra matched exactly. Execution details and hashes
 | 6 | 217 | 16 | 889 | 0.0137994087923 |
 
 Exact wide spectra use 255×4 uint32 least-significant-first limbs. Retained evidence: `tbcc:tbcc-gridsearch-results/k120n254-v4v5v6-m7-j-tbcc-run01/retained/`. Restore exact objects with `rclone copyto` and verify SHA-256 against the retention manifest. Extract the pilot archive to a temporary directory and verify its member hashes.
+## Joint ELF-TBCC results (strictly staged ν=3 → 4 → 5 → 6)
+
+The joint domain uses the current mixed-degree TBCC enumerator. Each memory advances only after validation, local and Drive retention, publication, cleanup, and confirmed Colab session shutdown.
+
+| ν | Joint winner ELF / TBCC (octal) | dmin | A_dmin | DSU at 2.5 dB | Cyclic | Coverage |
+|---:|---|---:|---:|---:|---|---|
+| 3 | — | — | — | — | — | Pending |
+| 4 | — | — | — | — | — | Pending |
+| 3 | 235 / [13,17] | 13 | 889 | 0.176590556422 | yes | 612/612 complete |
+| 6 | — | — | — | — | — | Pending |
+
+
+### ν=3 joint-search evidence
+
+Winner: ELF 235 with TBCC [13,17], dmin=13, A_dmin=889.
+Best cyclic: 235 / ['13', '17']; best with both generators degree nu: 235 / ['13', '17'].
+Full ranking: [CSV](../distance_spectrum_computation/output/k120n254-v3v4v5v6-m7-joint-run01/nu3/rankings.csv) · [validation](../distance_spectrum_computation/output/k120n254-v3v4v5v6-m7-joint-run01/nu3/validation_report.json).
