@@ -69,7 +69,7 @@ The joint domain uses the current mixed-degree TBCC enumerator. Each memory adva
 | 3 | — | — | — | — | — | Pending |
 | 4 | — | — | — | — | — | Pending |
 | 3 | 235 / [13,17] | 13 | 889 | 0.176590556422 | yes | 612/612 complete |
-| 6 | — | — | — | — | — | Pending |
+| 4 | 313 / [23,35] | 14 | 762 | 0.0613767110786 | yes | 2932/2932 complete |
 
 
 ### ν=3 joint-search evidence
@@ -77,3 +77,9 @@ The joint domain uses the current mixed-degree TBCC enumerator. Each memory adva
 Winner: ELF 235 with TBCC [13,17], dmin=13, A_dmin=889.
 Best cyclic: 235 / ['13', '17']; best with both generators degree nu: 235 / ['13', '17'].
 Full ranking: [CSV](../distance_spectrum_computation/output/k120n254-v3v4v5v6-m7-joint-run01/nu3/rankings.csv) · [validation](../distance_spectrum_computation/output/k120n254-v3v4v5v6-m7-joint-run01/nu3/validation_report.json).
+
+### ν=4 joint-search evidence
+
+Winner: ELF 313 with TBCC [23,35], dmin=14, A_dmin=762.
+Best cyclic: 313 / ['23', '35']; best with both generators degree nu: 313 / ['23', '35'].
+Full ranking: [CSV](../distance_spectrum_computation/output/k120n254-v3v4v5v6-m7-joint-run01/nu4/rankings.csv) · [validation](../distance_spectrum_computation/output/k120n254-v3v4v5v6-m7-joint-run01/nu4/validation_report.json).
